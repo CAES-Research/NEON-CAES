@@ -11,7 +11,7 @@
 # Author: Binu Mani Tripathi
 #
 # Workflow: 16S rRNA gene sequence processing
-# Software: QIIME 2 (version 2023.2)
+# Software: QIIME 2 (version 2025.4)
 #
 # Four Illumina MiSeq sequencing runs were processed
 # independently using VSEARCH and Deblur. The resulting
@@ -22,7 +22,7 @@
 set -e
 
 # Activate the QIIME2 environment
-conda activate qiime2-2023.2
+conda activate qiime2-2025.4
 
 # Number of computational threads
 THREADS=40
